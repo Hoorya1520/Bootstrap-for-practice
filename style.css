@@ -1,0 +1,5 @@
+.spacing{
+    margin-right:90px !important;
+    gap: 30px !important;
+    display: flex !important;
+}
